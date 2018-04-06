@@ -17,3 +17,7 @@
 ## Update or add top-level pages to navigation, thumbnail images in the table of contents
 
 - File: https://github.com/consultR/consultR.github.io/blob/master/_data/navigation.yml
+
+## Update the home name, tagline and 'Contact Us' button
+
+- File: https://github.com/consultR/consultR.github.io/blob/master/_layouts/home.html
